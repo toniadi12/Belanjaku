@@ -1,0 +1,16 @@
+export const Colors = {
+  background:    '#0D0F1A',
+  surface:       '#1A1F35',
+  primary:       '#8C1A26',
+  primaryText:   '#FFFFFF',
+  unchecked:     '#C04B5A',
+  checked:       '#00C9A7',
+  progressFill:  '#00C9A7',
+  progressTrack: '#2D2D50',
+  textPrimary:   '#FFFFFF',
+  textChecked:   '#6B6B8A',
+  textLabel:     '#9E9EBB',
+  border:        '#2A2D45',
+  badgeBg:       '#252840',
+  icon:          '#6B6B8A',
+} as const;
